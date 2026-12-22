@@ -62,3 +62,4 @@ Keep a small eval set from day one, even five prompts with expected outputs. Eve
 Google Adk is a product of Google. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Google.
 
 <!-- m:2765d635ca -->
+
